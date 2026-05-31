@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSH Device Connect"
+  short_description: "Connect to configured local SSH devices by name."
+  default_prompt: "Use $ssh-device-connect to connect to my configured SSH device."
